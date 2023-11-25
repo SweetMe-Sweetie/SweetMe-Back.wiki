@@ -224,7 +224,7 @@ Response 예시
         "heartCount": 1,
         "heart": false
     },
-    ...
+    "..."
 ]
 ```
 <br>
@@ -367,7 +367,7 @@ Response 예시
         "heartCount": 0,
         "heart": false
     },
-    ....
+    "..."
 ]
 ```
 <br>
