@@ -1,6 +1,7 @@
 ## ✨ 결제 요청 POST /payment
 **Request Parameters**
 - Headers: Authorization 
+
 | Field | Type |
 |:---|:---|
 |postId|Long|
