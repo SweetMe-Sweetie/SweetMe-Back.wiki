@@ -76,44 +76,8 @@ Response 예시
 <br>
 
 ## ✨ 모집글 수정 PUT /posts/{post_id}
-**Request Parameters**
-- Headers: Authorization 
-
-| Field | Type | Description |
-|:---|:---|:---|
-|title|String|
-|content|String|
-|deadLine|LocalDateTime|
-|startDate|LocalDateTime|
-|endDate|LocalDateTime|
-|people|Integer|
-|category|String|enum: `FRONTEND`, `BACKEND`, `ALGORITHM`, `GAME`, `AI`, `DEV_ETC`, `ENGLISH`, `CHINESE`, `JAPANESE`, `FRENCH`, `GERMAN`, `SPANISH`, `LAN_ETC`, `ISSUE`, `BOOK`, `EXERCISE`, `GET_UP`, `DAILY_ETC`|
-|meeting|String|enum: `OFFLINE`, `ONLINE`|
-|contact|String|enum: `KAKAO_OPENCHAT`, `GOOGLE_FORM`, `NAVER_FORM`, `EMAIL`|
-<br>
-
-**Response Parameters**
-| Field | Type | Description |
-|:---|:---|:---|
-|postId|Long|
-|memberName|String|
-|profileImage|String|
-|title|String|
-|content|String|
-|createdDate|LocalDateTime|
-|deadLine|LocalDateTime|
-|startDate|LocalDateTime|
-|endDate|LocalDateTime|
-|people|Integer|
-|view|Integer|
-|recruitment|Boolean|
-|category|String|enum: `FRONTEND`, `BACKEND`, `ALGORITHM`, `GAME`, `AI`, `DEV_ETC`, `ENGLISH`, `CHINESE`, `JAPANESE`, `FRENCH`, `GERMAN`, `SPANISH`, `LAN_ETC`, `ISSUE`, `BOOK`, `EXERCISE`, `GET_UP`, `DAILY_ETC`|
-|meeting|String|enum: `OFFLINE`, `ONLINE`|
-|contact|String|enum: `KAKAO_OPENCHAT`, `GOOGLE_FORM`, `NAVER_FORM`, `EMAIL`|
-|promotion|Boolean|
-<br>
-
 Request 예시
+- Headers: Authorization 
 ```json
 {
     "title" : "HSK 5급 스터디 모집합니다!",
