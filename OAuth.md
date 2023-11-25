@@ -21,6 +21,7 @@
     "code" : "6GzscYYzvXvvsedslgw2JWyV0JOjYW7wgSla6lKFZrZKPXPsAAABjAbP2gjHP8VuE1ZNOQ"
 }
 ```
+<br>
 
 **Response 예시**
 ```json
@@ -32,6 +33,7 @@
     "isfirst": false
 }
 ```
+<br>
 
 ## ✨ 카카오 로그아웃 POST /kakao/logout
 **Request Parameters**
