@@ -43,11 +43,13 @@
 **Request 예시**
 ```json
 ```
+<br>
 
 **Response 예시**
-```json
+```
 redirect:/
 ```
+<br>
 
 ## ✨ 회원탈퇴 DELETE /kakao/unlink
 **Request Parameters**
@@ -57,9 +59,10 @@ redirect:/
 **Request 예시**
 ```json
 ```
+<br>
 
 **Response 예시**
-```json
+```
 redirect:/
 ```
-
+<br>
