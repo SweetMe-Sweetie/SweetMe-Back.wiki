@@ -29,7 +29,6 @@ Response 예시
 ## ✨ 사용자 닉네임 수정 PATCH /members
 **Request Parameters**
 - Headers: Authorization
-<br>
 | Field | Type |
 |:---|:---|
 |nickname|string|
