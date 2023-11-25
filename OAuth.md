@@ -40,12 +40,12 @@ Response 예시
 - Headers: Authorization
 <br>
 
-**Request 예시**
+Request 예시
 ```json
 ```
 <br>
 
-**Response 예시**
+Response 예시
 ```json
 redirect:/
 ```
@@ -56,12 +56,12 @@ redirect:/
 - Headers: Authorization
 <br>
 
-**Request 예시**
+Request 예시
 ```json
 ```
 <br>
 
-**Response 예시**
+Response 예시
 ```json
 redirect:/
 ```
