@@ -15,7 +15,7 @@
 |isfirst|boolean|
 <br>
 
-**Request 예시**
+Request 예시
 ```json
 {
     "code" : "6GzscYYzvXvvsedslgw2JWyV0JOjYW7wgSla6lKFZrZKPXPsAAABjAbP2gjHP8VuE1ZNOQ"
@@ -23,7 +23,7 @@
 ```
 <br>
 
-**Response 예시**
+Response 예시
 ```json
 {
     "nickname": "조민서",
@@ -46,7 +46,7 @@
 <br>
 
 **Response 예시**
-```
+```json
 redirect:/
 ```
 <br>
@@ -62,7 +62,7 @@ redirect:/
 <br>
 
 **Response 예시**
-```
+```json
 redirect:/
 ```
 <br>
