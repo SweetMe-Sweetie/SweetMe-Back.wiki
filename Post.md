@@ -10,9 +10,9 @@
 |startDate|LocalDateTime|
 |endDate|LocalDateTime|
 |people|Integer|
-|category|String|FRONTEND, BACKEND, ALGORITHM, GAME, AI, DEV_ETC, ENGLISH, CHINESE, JAPANESE, FRENCH, GERMAN, SPANISH, LAN_ETC, ISSUE, BOOK, EXERCISE, GET_UP, DAILY_ETC|
-|meeting|String|OFFLINE, ONLINE|
-|contact|String|KAKAO_OPENCHAT, GOOGLE_FORM, NAVER_FORM, EMAIL|
+|category|String|enum: `FRONTEND`, `BACKEND`, `ALGORITHM`, `GAME`, `AI`, `DEV_ETC`, `ENGLISH`, `CHINESE`, `JAPANESE`, `FRENCH`, `GERMAN`, `SPANISH`, `LAN_ETC`, `ISSUE`, `BOOK`, `EXERCISE`, `GET_UP`, `DAILY_ETC`|
+|meeting|String|enum: `OFFLINE`, `ONLINE`|
+|contact|String|enum: `KAKAO_OPENCHAT`, `GOOGLE_FORM`, `NAVER_FORM`, `EMAIL`|
 <br>
 
 **Response Parameters**
