@@ -133,13 +133,12 @@ true
 Request 예시
 - Headers: Authorization 
 ```json
-
 ```
 <br>
 
 Response 예시
 ```json
-
+"성공적으로 삭제되었습니다."
 ```
 <br>
 
@@ -268,13 +267,53 @@ Response 예시
 Request 예시
 - Headers: Authorization 
 ```json
-
 ```
 <br>
 
 Response 예시
 ```json
-
+[
+    {
+        "postId": 69,
+        "memberName": "태영쓰",
+        "profileImage": "http://k.kakaocdn.net/dn/bxsFNI/btsAKTjFS70/0bkk3PfeUaz8WW9qIokeD0/img_640x640.jpg",
+        "title": "JS 함께 공부해요!",
+        "content": "안녕하세요, JavaScript 스터디를 함께할 스터디원을 모집합니다.\n6달 동안 진행할 예정이고 매주 금요일마다 스터디 인증을 하려고 합니다.\n스터디를 진행할 책은 『모던 자바스크립트 Deep Dive』 입니다.\n진도 범위는 같이 정해봐요!\n왕초보 환영합니다. 열심히 하실 분 환영해요.\n아래 오픈채팅 링크로 들어와서 스윗미 보고 지원했다고 말씀해 주세요.\nhttps://open.kakao.com/o/sweetme",
+        "createdDate": "2023-11-25T21:27:28.001607",
+        "deadLine": "2023-11-30T00:00:00",
+        "startDate": "2023-12-07T00:00:00",
+        "endDate": "2024-05-07T00:00:00",
+        "people": 3,
+        "view": 3,
+        "recruitment": false,
+        "category": "FRONTEND",
+        "meeting": "OFFLINE",
+        "contact": "KAKAO_OPENCHAT",
+        "promotion": true,
+        "heartCount": 2,
+        "heart": true
+    },
+    {
+        "postId": 36,
+        "memberName": "태영쓰",
+        "profileImage": "http://k.kakaocdn.net/dn/bxsFNI/btsAKTjFS70/0bkk3PfeUaz8WW9qIokeD0/img_640x640.jpg",
+        "title": "신문 스터디 하실 분",
+        "content": "언론고시 준비 같이 할 겸 신문 스터디 하실 분 구해요",
+        "createdDate": "2023-11-22T23:46:30.344582",
+        "deadLine": "2023-12-05T00:00:00",
+        "startDate": "2023-12-05T00:00:00",
+        "endDate": "2024-12-05T00:00:00",
+        "people": 11,
+        "view": 46,
+        "recruitment": false,
+        "category": "ISSUE",
+        "meeting": "ONLINE",
+        "contact": "GOOGLE_FORM",
+        "promotion": true,
+        "heartCount": 2,
+        "heart": true
+    }
+]
 ```
 <br>
 
