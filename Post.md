@@ -221,8 +221,8 @@ Response 예시
         "meeting": "OFFLINE",
         "contact": "KAKAO_OPENCHAT",
         "promotion": true,
-        "heartCount": 1,
-        "heart": false
+        "heartCount": 2,
+        "heart": true
     },
     "..."
 ]
@@ -409,7 +409,7 @@ Response 예시
         "contact": "KAKAO_OPENCHAT",
         "promotion": false,
         "heartCount": 3,
-        "heart": false
+        "heart": true
     },
     {
         "postId": 68,
