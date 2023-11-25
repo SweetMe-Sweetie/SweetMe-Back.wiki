@@ -2,17 +2,17 @@
 **Request Parameters**
 | Field | Type |
 |:---|:---|
-|code|string|
+|code|String|
 <br>
 
 **Response Parameters**
 | Field | Type |
 |:---|:---|
-|nickname|string|
-|email|string|
-|accessToken|string|
-|refreshToken|string|
-|isfirst|boolean|
+|nickname|String|
+|email|String|
+|accessToken|String|
+|refreshToken|String|
+|isfirst|Boolean|
 <br>
 
 Request 예시
