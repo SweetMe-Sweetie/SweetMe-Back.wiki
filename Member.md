@@ -29,7 +29,6 @@ Response 예시
 ## ✨ 사용자 닉네임 수정 PATCH /members
 **Request Parameters**
 - Headers: Authorization 
-
 | Field | Type |
 |:---|:---|
 |nickname|string|
@@ -55,7 +54,7 @@ Response 예시
 ```json
 {
     "nickname": "민서",
-    "email": "whalstj2007@naver.com",
+    "email": "rove.minseo@gmail.com",
     "profileImage": "http://k.kakaocdn.net/dn/bDl6KQ/btsAr6dlIuo/mWekVJjJR4Ky5WcfEulmT0/img_640x640.jpg"
 }
 ```
