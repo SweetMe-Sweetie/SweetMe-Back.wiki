@@ -372,34 +372,65 @@ Response 예시
 ```
 <br>
 
-## ✨ 메인페이지 필터링 및 정렬 조회 GET /posts/filtering
+## ✨ 메인페이지 필터링 및 정렬 조회 GET /posts/filtering?recruitment={recruitment}&category={category}&sort={sort}
 **Request Parameters**
-- Headers: Authorization 
+- Headers: Authorization (optional)
 
 | Field | Type | Description |
 |:---|:---|:---|
-|title|String|
-|content|String|
-|deadLine|LocalDateTime|
-|startDate|LocalDateTime|
-|endDate|LocalDateTime|
-|people|Integer|
+|recruitment|Boolean|
 |category|String|enum: `FRONTEND`, `BACKEND`, `ALGORITHM`, `GAME`, `AI`, `DEV_ETC`, `ENGLISH`, `CHINESE`, `JAPANESE`, `FRENCH`, `GERMAN`, `SPANISH`, `LAN_ETC`, `ISSUE`, `BOOK`, `EXERCISE`, `GET_UP`, `DAILY_ETC`|
-|meeting|String|enum: `OFFLINE`, `ONLINE`|
-|contact|String|enum: `KAKAO_OPENCHAT`, `GOOGLE_FORM`, `NAVER_FORM`, `EMAIL`|
-<br>
-
-**Response Parameters**
+|sort|String|enum: `DATE`, `VIEW`, `HEART`|
 <br>
 
 Request 예시
 ```json
-
 ```
 <br>
 
 Response 예시
 ```json
-
+[
+    {
+        "postId": 31,
+        "memberName": "하나둘셋",
+        "profileImage": "https://drive.google.com/file/d/1Ty3KesiUVDeWs6YPOP-iXA5IG3Z-h6hD/view?usp=drive_link",
+        "title": "스프링 스터디원 모집합니다",
+        "content": "스프링 스터디원을 모집합니다~ 많은 관심 부탁드려요!!",
+        "createdDate": "2023-11-22T23:35:13.467395",
+        "deadLine": "2023-10-10T00:00:00",
+        "startDate": "2023-10-20T00:00:00",
+        "endDate": "2023-12-20T00:00:00",
+        "people": 10,
+        "view": 26,
+        "recruitment": false,
+        "category": "BACKEND",
+        "meeting": "ONLINE",
+        "contact": "KAKAO_OPENCHAT",
+        "promotion": false,
+        "heartCount": 3,
+        "heart": false
+    },
+    {
+        "postId": 68,
+        "memberName": "하나둘셋",
+        "profileImage": "https://drive.google.com/file/d/1Ty3KesiUVDeWs6YPOP-iXA5IG3Z-h6hD/view?usp=drive_link",
+        "title": "JPA 스터디원 모집합니다",
+        "content": "안녕하세요, JPA 스터디를 함께할 팀원을 모집합니다.\n3달 동안 진행할 예정이고 매주 금요일마다 스터디 인증을 하려고 합니다.\n스터디를 진행할 책은 『자바 ORM 표준 JPA 프로그래밍』입니다.\n왕초보 환영합니다.\n아래 오픈채팅 링크로 들어와서 스윗미 보고 지원했다고 말씀해 주세요.\n\nhttps://open.kakao.com/o/sweetme",
+        "createdDate": "2023-11-25T19:59:27.836884",
+        "deadLine": "2024-01-05T00:00:00",
+        "startDate": "2024-01-10T00:00:00",
+        "endDate": "2024-04-10T00:00:00",
+        "people": 5,
+        "view": 2,
+        "recruitment": false,
+        "category": "BACKEND",
+        "meeting": "ONLINE",
+        "contact": "KAKAO_OPENCHAT",
+        "promotion": false,
+        "heartCount": 0,
+        "heart": false
+    }
+]
 ```
 <br>
