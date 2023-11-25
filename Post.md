@@ -1,4 +1,4 @@
-## ✨ 모집글 작성  POST  /posts
+## ✨ 모집글 작성 POST /posts
 **Request Parameters**
 - Headers: Authorization 
 
@@ -75,9 +75,9 @@ Response 예시
 ```
 <br>
 
-## ✨ 모집글 수정  PUT  /posts/{post_id}
-## ✨ 모집 여부 변경  PATCH  /posts/{post_id}
-## ✨ 모집글 삭제  DELETE  /posts/{post_id}
+## ✨ 모집글 수정 PUT /posts/{post_id}
+## ✨ 모집 여부 변경 PATCH /posts/{post_id}
+## ✨ 모집글 삭제 DELETE /posts/{post_id}
 ## ✨ 모집글 상세 조회 GET /posts/{post_id}
 ## ✨ 모집글 전체 목록 조회 GET /posts
 ## ✨ 내가 작성한 글 목록 조회 GET /posts/member
