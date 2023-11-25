@@ -6,9 +6,9 @@
 **Response Parameters**
 | Field | Type |
 |:---|:---|
-|nickname|string|
-|email|string|
-|profileImage|string|
+|nickname|String|
+|email|String|
+|profileImage|String|
 <br>
 
 Request 예시
@@ -31,15 +31,15 @@ Response 예시
 - Headers: Authorization 
 | Field | Type |
 |:---|:---|
-|nickname|string|
+|nickname|String|
 <br>
 
 **Response Parameters**
 | Field | Type |
 |:---|:---|
-|nickname|string|
-|email|string|
-|profileImage|string|
+|nickname|String|
+|email|String|
+|profileImage|String|
 <br>
 
 Request 예시
